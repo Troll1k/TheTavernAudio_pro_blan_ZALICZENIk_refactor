@@ -1,4 +1,4 @@
-<REAPER_PROJECT 0.1 "6.81/win64" 1795170126
+<REAPER_PROJECT 0.1 "6.81/win64" 1795774253
   <NOTES 0 2
   >
   RIPPLE 0
@@ -16,13 +16,13 @@
   TIMEMODE 1 5 -1 30 0 0 -1
   VIDEO_CONFIG 0 0 256
   PANMODE 3
-  CURSOR 5.03416672708881
-  ZOOM 392.51779035588163 1627 0
-  VZOOMEX 9.11574078 0
+  CURSOR 6.3691380656488
+  ZOOM 25.47655226259537 0 0
+  VZOOMEX 7.17129612 0
   USE_REC_CFG 0
   RECMODE 1
   SMPTESYNC 0 30 100 40 1000 300 0 0 1 0 0
-  LOOP 0
+  LOOP 1
   LOOPGRAN 0 4
   RECORD_PATH "" ""
   <RECORD_CFG
@@ -60,8 +60,8 @@
   GLOBAL_AUTO -1
   TEMPO 120 4 4
   PLAYRATE 1 0 0.25 4
-  SELECTION 0 0
-  SELECTION2 0 0
+  SELECTION 6.3691380656488 51.06656452530022
+  SELECTION2 6.3691380656488 51.06656452530022
   MASTERAUTOMODE 0
   MASTERTRACKHEIGHT 0 0
   MASTERPEAKCOL 16576
@@ -148,13 +148,13 @@
     BEAT -1
     AUTOMODE 0
     VOLPAN 1 0 -1 -1 1
-    MUTESOLO 0 0 0
+    MUTESOLO 1 0 0
     IPHASE 0
     PLAYOFFS 0 1
     ISBUS 0 0
     BUSCOMP 0 0 0 0 0
     SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
-    SEL 1
+    SEL 0
     REC 0 0 1 0 0 0 0 0
     VU 2
     TRACKHEIGHT 0 0 0 0 0 0
@@ -187,6 +187,50 @@
         FILE "u_xjrmmgxfru-hit-flesh-01-266311.mp3" 1
       >
     >
+    <ITEM
+      POSITION 6.35812930678211
+      SNAPOFFS 0
+      LENGTH 34.24813808282897
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0.01 0 1 0 0 0
+      FADEOUT 1.1 0.01 13.904982 1 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {41928D9B-9908-4052-A7D3-0C82B04AE07A}
+      IID 5
+      NAME freesound_community-haunted-ghost-ship-77461.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 24.36182025050439
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {11B724ED-DEC1-42FD-83DF-DA1C123762FE}
+      <SOURCE MP3
+        FILE "C:\Users\mfilipc2\Downloads\freesound_community-haunted-ghost-ship-77461.mp3" 1
+      >
+    >
+    <ITEM
+      POSITION 26.70128530296984
+      SNAPOFFS 0
+      LENGTH 24.36182025050434
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0.01 13.904982 1 1 0 0
+      FADEOUT 1 0.01 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {980620BF-E16E-4C59-B82A-D5C4C7CFB8D7}
+      IID 5
+      NAME freesound_community-haunted-ghost-ship-77461.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {8EC7F927-2556-4836-85E7-FF799BAC4EAB}
+      <SOURCE MP3
+        FILE "C:\Users\mfilipc2\Downloads\freesound_community-haunted-ghost-ship-77461.mp3" 1
+      >
+    >
   >
   <TRACK {833BC5B4-9C3E-41DE-9A4E-8393C8BD1EB8}
     NAME u_xjrmmgxfru-hit-flesh-02-266309
@@ -194,7 +238,7 @@
     BEAT -1
     AUTOMODE 0
     VOLPAN 1 0 -1 -1 1
-    MUTESOLO 0 0 0
+    MUTESOLO 1 0 0
     IPHASE 0
     PLAYOFFS 0 1
     ISBUS 0 0
@@ -233,6 +277,50 @@
         FILE "u_xjrmmgxfru-hit-flesh-02-266309.mp3" 1
       >
     >
+    <ITEM
+      POSITION 6.35363148803439
+      SNAPOFFS 0
+      LENGTH 24.25429759345308
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1.1 0.01 13.946362 1 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {07F64906-B18B-4F20-8D34-CC23EC4C0F73}
+      IID 23
+      NAME freesound_community-015922_whispers-39schizophrenic39-or-ghost-like-voices-56253.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 37.62087388143668
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {4FEE00C1-3461-420B-9142-5D1C2494BD5C}
+      <SOURCE MP3
+        FILE "C:\Users\mfilipc2\Downloads\freesound_community-015922_whispers-39schizophrenic39-or-ghost-like-voices-56253.mp3" 1
+      >
+    >
+    <ITEM
+      POSITION 16.66156729906117
+      SNAPOFFS 0
+      LENGTH 34.40531447464262
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0.01 13.946362 1 1 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {7CBBA8D3-6FA3-4CB8-8340-EA15FCE72EEE}
+      IID 23
+      NAME freesound_community-015922_whispers-39schizophrenic39-or-ghost-like-voices-56253.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {DD71B713-1E33-4DC0-AC32-39C3E386B96D}
+      <SOURCE MP3
+        FILE "C:\Users\mfilipc2\Downloads\freesound_community-015922_whispers-39schizophrenic39-or-ghost-like-voices-56253.mp3" 1
+      >
+    >
   >
   <TRACK {27D3C53E-9475-4EB9-9E10-7A47F04C7BF1}
     NAME u_xjrmmgxfru-hit-flesh-03-266308
@@ -240,7 +328,7 @@
     BEAT -1
     AUTOMODE 0
     VOLPAN 1 0 -1 -1 1
-    MUTESOLO 0 0 0
+    MUTESOLO 1 2 0
     IPHASE 0
     PLAYOFFS 0 1
     ISBUS 0 0
@@ -279,5 +367,97 @@
         FILE "u_xjrmmgxfru-hit-flesh-03-266308.mp3" 1
       >
     >
+    <ITEM
+      POSITION 6.36985699224937
+      SNAPOFFS 0
+      LENGTH 37.52909435889985
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1.1 0.01 9.248951 1 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {AD6B1430-5F3B-4CBE-86F2-6FA9F740D725}
+      IID 58
+      NAME alesiadavina-ghost-atmosphere-ghostly-singing-188635.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 31.28558436467692
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {AE3D9A8B-4589-49D1-A4F1-A43AE5DA0C5F}
+      <SOURCE MP3
+        FILE "C:\Users\mfilipc2\Downloads\alesiadavina-ghost-atmosphere-ghostly-singing-188635.mp3" 1
+      >
+    >
+    <ITEM
+      POSITION 34.64999999999979
+      SNAPOFFS 0
+      LENGTH 16.41658219963588
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0.01 9.248951 1 1 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {6F51423E-250A-43A1-A196-5A2D5CEDA966}
+      IID 58
+      NAME alesiadavina-ghost-atmosphere-ghostly-singing-188635.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 15.13306091659729
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {9DC4D0BB-853E-411F-AE79-7E5A3DFBA3D4}
+      <SOURCE MP3
+        FILE "C:\Users\mfilipc2\Downloads\alesiadavina-ghost-atmosphere-ghostly-singing-188635.mp3" 1
+      >
+    >
+  >
+  <TRACK {C5836F27-E6A6-43CB-9DD0-31ABDC74972F}
+    NAME ""
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 1 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
+    SEL 1
+    REC 0 0 1 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {C5836F27-E6A6-43CB-9DD0-31ABDC74972F}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+  >
+  <TRACK {3E4097FB-D5F8-4473-B8AB-1B7A8D02E0E1}
+    NAME ""
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 1 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {3E4097FB-D5F8-4473-B8AB-1B7A8D02E0E1}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
   >
 >
